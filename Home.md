@@ -2,7 +2,7 @@
 O app Calça Jeans é um aplicativo simples educativo com informações básicas a respeito de confecção de calça jeans, apresentando um breve tutorial e um Quiz contendo 10 perguntas.
 
 ## Gráfico de navegação
-![gráfico de navegação](https://user-images.githubusercontent.com/70111888/96081145-11ff7a80-0e8f-11eb-9e20-5c1c992645e5.jpg)
+![gráfico_navegação](https://user-images.githubusercontent.com/70111888/96193334-5423cd00-0f1e-11eb-87f7-68a22e201b06.jpg)
 
 ## Widget Tree - _Aplicativo_
 ![Widget tree - app](https://user-images.githubusercontent.com/70111888/96081189-2e031c00-0e8f-11eb-943b-43b6c7339517.jpg)
@@ -18,7 +18,7 @@ A área disponível da tela(_scaffold_) é preenchida na sua área central(_cent
 Essa tela apresenta o menu inicial, onde o usuário escolhe se quer ver o Tutorial ou o Quiz.
 Parte da área disponível da tela(_scaffold_) é utilizada para a Appbar, que contém um texto(_text_).
 A área restante é preenchida(_container_) com 2 elementos(_container_) dispostos em uma lista(_listView_) com uma margem em relação a tela(_padding_). 
-Cada elemento da _listView_ é um _container_ cuja toda sua região ao ser clicada(_inkwell_) faz navegar para outra tela. Nesse _container_ a imagem(_image_), o texto(_text_) e um retangulo para espaçamento(_sizedBox_) são implementados em uma coluna (_column_). Existe margem entre os elementos(_padding_).
+Cada elemento da _listView_ é um _container_ cuja toda sua região ao ser clicada(_inkwell_) faz navegar para outra tela. Nesse _container_ a imagem(_image_), o texto(_text_) e um retângulo para espaçamento(_sizedBox_) são implementados em uma coluna (_column_). Existe margem entre os elementos(_padding_).
 
 ![home](https://user-images.githubusercontent.com/70111888/96085055-97d2f400-0e96-11eb-9f63-7bf53e9e887a.jpg)
 
