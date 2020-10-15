@@ -90,3 +90,5 @@ Essa tela permanece ativa por 3000ms, e após esse tempo automaticamente navega 
 
 ![telalogin2](https://user-images.githubusercontent.com/70111888/96094651-fd79ad00-0ea3-11eb-9cc6-09ac1ae32c29.jpg)
 
+## Vídeo de funcionamento
+[Vídeo de funcionamento](https://youtu.be/i1brS9CvpmI)
