@@ -1,5 +1,5 @@
 # CALÇA JEANS
-O app Calça Jeans é um aplicativo simples educativo com informações básicas a respeito de confecção de calça jeans, apresentando um breve tutorial e um Quiz contendo 10 perguntas.
+O app Calça Jeans é um aplicativo simples educativo com informações básicas a respeito de confecção de calça jeans, apresentando um breve Tutorial e um Quiz contendo 10 perguntas.
 
 ## Gráfico de navegação
 ![gráfico_navegação](https://user-images.githubusercontent.com/70111888/96193334-5423cd00-0f1e-11eb-87f7-68a22e201b06.jpg)
